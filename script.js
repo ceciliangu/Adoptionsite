@@ -38,3 +38,9 @@ adoptButtons.forEach(button => {
         window.location.href = '#adoptForm';
     });
 });
+
+const meetthecatsbtn = document.getElementById("cats");
+
+meetthecatsbtn.addEventListener("click", () => {
+    window.location.href = '#ourcats';
+});

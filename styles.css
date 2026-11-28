@@ -209,6 +209,10 @@ body {
     margin-bottom: 6px;
 }
 
+.cat-card img.applePic {
+    object-position: top;
+}
+
 .cat-card h3 {
     margin: 0 0 2px;
     font-family: var(--font-body);

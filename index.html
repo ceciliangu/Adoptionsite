@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feline & Co. Rescue</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="page-container">
+        <header class="navbar">
+            <a href="#" class="logo">Feline & Co.<br>Rescue</a>
+            <nav class="navLinks">
+                <a href="#cats">Adopt</a>
+                <a href="#howitworks">About Us</a>
+                <a href="#adoptForm">Foster</a>
+                <a href="#adoptForm">Volunteer</a>
+                <a href="#adoptForm">Support</a>
+                <a href="#adoptForm" class="donate-btn">Donate</a>
+            </nav>
+        </header>
+
+        <main class="main-content">
+            <section class="hero">
+                <div class="heroText">
+                    <h1>Find Your New Best Friend</h1>
+                    <p>Compassionate rescue cats waiting for cozy homes, gentle routines, and lifelong companionship.
+                    </p>
+                    <div class="heroButtons">
+                        <a href="#cats" class="btn primary">Meet the Cats</a>
+                        <a href="#howitworks" class="btn secondary">How to Adopt</a>
+                    </div>
+                </div>
+                <div class="heroImg">
+                    <img src="./Assets/asset3.jpg" alt="Rescue cat">
+                </div>
+            </section>
+
+            <div id="cats" class="cats-section">
+                <h2>Meet Our Cats</h2>
+
+                <div class="catGrid">
+                    <article class="box cat-card">
+                        <img src="./Assets/asset2.jpg"
+                            alt="This is a picture of Milo the cat in a bit of a curled up position">
+                        <h3>Milo</h3>
+                        <p>Playful, curious, and always ready for window naps.</p>
+                        <button class="adoptBtn" data-adopt="Milo">Apply to Adopt</button>
+                    </article>
+
+                    <article class="box cat-card">
+                        <img src="./Assets/asset4.jpg" alt="A white cat with black spots on a white surface">
+                        <h3>Luna</h3>
+                        <p>Sweet-natured lap cat who loves gentle chin scratches.</p>
+                        <button class="adoptBtn" data-adopt="Luna">Apply to Adopt</button>
+                    </article>
+
+                    <article class="box cat-card">
+                        <img src="./Assets/asset5.jpg"
+                            alt="A cat sitting on a white surface with its front paws crossed">
+                        <h3>Apple</h3>
+                        <p>Bright-eyed explorer with a soft purr and big personality.</p>
+                        <button class="adoptBtn" data-adopt="Apple">Apply to Adopt</button>
+                    </article>
+
+                    <article class="box cat-card">
+                        <img src="./Assets/asset1.jpg"
+                            alt="This is a picture of Orange the cat lying on its side on a white surface">
+                        <h3>Orange</h3>
+                        <p>Goofy, affectionate companion who greets you at the door.</p>
+                        <button class="adoptBtn" data-adopt="Orange">Apply to Adopt</button>
+                    </article>
+                </div>
+            </div>
+
+            <section id="howitworks" class="steps-section">
+                <h2>How It Works</h2>
+
+                <div class="steps-container">
+                    <div class="step">
+                        <h3>Browse & Apply</h3>
+                        <p>Explore our available rescue cats and submit an online inquiry form for the cat that best
+                            fits your lifestyle.</p>
+                    </div>
+
+                    <div class="step">
+                        <h3>Interview & Meeting</h3>
+                        <p>Complete a quick virtual interview with our team and schedule a meet-and-greet to get to know
+                            your potential feline friend.</p>
+                    </div>
+
+                    <div class="step">
+                        <h3>Take Home Your Companion!</h3>
+                        <p>Finalize your adoption paperwork, review care guidelines, and welcome your new family member
+                            to their forever home!</p>
+                    </div>
+                </div>
+            </section>
+
+            <div id="adoptForm" class="form-section">
+                <div class="box formBox">
+                    <h2>Adoption Inquiry Form</h2>
+
+                    <form id="inquiry_form" class="adoptionForm">
+                        <input type="text" name="fullName" placeholder="Full Name" required>
+                        <input type="email" name="email" placeholder="Email Address" required>
+                        <input type="text" name="interestedCat"
+                            placeholder="Cat You Are Interested In (e.g., Milo, Luna, Apple, Orange)" required>
+                        <textarea name="additionalInfo" class="message-box"
+                            placeholder="Tell us about your home environment, schedule, and any experience with cats..."></textarea>
+
+                        <div class="submitWrap">
+                            <button type="submit" class="submit-button">Submit</button>
+                        </div>
+
+                        <p id="form_status"></p>
+                    </form>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
